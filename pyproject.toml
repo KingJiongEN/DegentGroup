@@ -33,7 +33,7 @@ autoflake = "^2.3.1"
 genpy = "^2022.1"
 pytest-xprocess = "^0.23.0"
 base58 = "^2.1.1"
-pyautogen = { git = "https://github.com/ag2ai/ag2.git", rev = "745a3a5d3cdd2723489e31c9229abe1e089816c2" }
+ag2 = { git = "https://github.com/ag2ai/ag2.git", rev = "745a3a5d3cdd2723489e31c9229abe1e089816c2" }
 pillow = "^11.0.0"
 setuptools = "^75.6.0"
 flake8 = "^7.1.1"
